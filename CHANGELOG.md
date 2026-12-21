@@ -1,3 +1,7 @@
+# 1.31
+- Bump TOC Interface version for Retail, Classic, BCC Classic and MoP Classic
+- Add TOC Interface version for Forever
+
 # 1.30
 - Bump TOC Interface version for Retail
 
